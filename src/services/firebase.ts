@@ -4,7 +4,7 @@ import { getFirestore } from "firebase/firestore";
 /*import { initializeAppCheck, ReCaptchaV3Provider } from "firebase/app-check";*/
 
 export const firebaseConfig = {
-  apiKey: "AIzaSyA-6i-piBRAaxTJj8gUPyDmNuEnt_FcX18",
+  apiKey: "{}",
   authDomain: "escala-igreja-493f8.firebaseapp.com",
   projectId: "escala-igreja-493f8",
   storageBucket: "escala-igreja-493f8.firebasestorage.app",
