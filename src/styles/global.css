@@ -1,0 +1,150 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #020617;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+body {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #020617;
+  color: #e2e8f0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Container central de telas */
+.center-page {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #0b1220;
+  border: 1px solid #1f2a37;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Inputs modernos */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: #0f1724;
+  border: 1px solid #1f2a37;
+  border-radius: 6px;
+  color: #e6eef8;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+/* Botões */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 18px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Links */
+a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .center-page {
+    margin: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  .center-page {
+    margin: 15px;
+    padding: 16px;
+  }
+
+  nav {
+    padding: 0 12px !important;
+  }
+}
+
+/* Centralização padrão para todas as páginas */
+.page-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Para celular, ajusta automaticamente */
+@media (max-width: 480px) {
+  .page-container {
+    padding: 15px;
+  }
+}
+
+.app-container {
+  width: 100%;
+  max-width: 900px;
+  /* largura padrão da aplicação */
+  padding: 20px;
+}
+
+table th,
+table td {
+  padding: 12px;
+}
+
+table th {
+  background: #1f2937;
+  color: #fff;
+}
+
+table tr:nth-child(even) {
+  background: #111827;
+}
+
+.hide-scrollbar {
+  overflow-y: auto;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
